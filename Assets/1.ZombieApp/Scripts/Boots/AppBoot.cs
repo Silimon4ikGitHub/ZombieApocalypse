@@ -1,3 +1,4 @@
+using System.Threading.Tasks;
 using UnityEngine;
 using ZombieApp.Services;
 
@@ -9,18 +10,31 @@ namespace ZombieApp.Boots
 
         public void Start()
         {
-            _DI_Controller.SetupDI();
 
-            InitializeServices();
+            StartApp();
+
+
         }
 
-        private void InitializeServices()
+        private async void StartApp()
         {
-            var saveLoadService = ServiceLocator.Get<SaveLoadService>();
+            await _DI_Controller.SetupDI();
 
-            saveLoadService.Initialize();
+            await InitializeServices();
+        }
 
-            _DI_Controller.InitializeServices();
+        private async Task InitializeServices()
+        {
+            await ProjectServiceProvider.Instance.InitializeServices();
+            
+            if (ProjectServiceProvider.Instance.IsAllServicesInitialized())
+            {
+                Debug.Log("[AppBoot] All services initialized successfully");
+            }
+
+            var saveLoadService = ProjectServiceProvider.Instance.Get<SaveLoadService>();
+
+            saveLoadService.Load();
         }
     }
 }

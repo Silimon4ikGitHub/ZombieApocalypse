@@ -7,6 +7,8 @@ namespace ZombieApp.Services
     /// </summary>
     public abstract class MonoService : MonoBehaviour, IService
     {
+        public bool Initialized { get => throw new System.NotImplementedException(); set => throw new System.NotImplementedException(); }
+
         protected virtual void Awake()
         {
             Initialize();
