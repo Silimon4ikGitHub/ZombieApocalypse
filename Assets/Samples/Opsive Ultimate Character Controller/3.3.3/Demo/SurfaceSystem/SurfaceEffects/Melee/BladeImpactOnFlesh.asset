@@ -20,6 +20,7 @@ MonoBehaviour:
   m_MinDecalScale: 1
   m_MaxDecalScale: 1
   m_AllowedDecalEdgeOverlap: 0.25
+  m_AudioConfig: {fileID: 0}
   m_AudioClips:
   - {fileID: 8300000, guid: d076551602a4e4e4ca56c07d049485a3, type: 3}
   - {fileID: 8300000, guid: aea3a2e240072164d86503179e95290d, type: 3}
@@ -28,7 +29,7 @@ MonoBehaviour:
   m_MaxAudioVolume: 1
   m_MinAudioPitch: 1
   m_MaxAudioPitch: 1
-  m_OneClipPerFrame: 0
+  m_MinAudioClipFrameInterval: -1
   m_RandomClipSelection: 1
   m_StateName: 
   m_StateDisableTimer: 10

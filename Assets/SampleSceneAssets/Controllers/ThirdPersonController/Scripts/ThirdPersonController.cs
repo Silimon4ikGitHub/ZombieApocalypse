@@ -124,6 +124,8 @@ namespace StarterAssets
 
         private void Start()
         {
+            Debug.Log("[TPS_Controller] SceneStart = ");
+
             _cinemachineTargetYaw = CinemachineCameraTarget.transform.rotation.eulerAngles.y;
             
             _hasAnimator = TryGetComponent(out _animator);

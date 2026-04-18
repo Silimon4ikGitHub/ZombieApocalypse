@@ -224,7 +224,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2703373566639112478}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 2.1086068, y: 0.5, z: -12.982303}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -1428,7 +1428,11 @@ MonoBehaviour:
     m_Option: 1
     m_ItemSetName: 
     m_Index: 0
-  m_DefaultLoadout: []
+  m_DefaultLoadout:
+  - ItemDefinition: {fileID: -8601406958748376164, guid: 4d325b7831c23df45a9f51480589d698, type: 2}
+    Amount: 1
+  - ItemDefinition: {fileID: -151098225111506175, guid: 4d325b7831c23df45a9f51480589d698, type: 2}
+    Amount: 100
   m_RemoveExceptions: []
 --- !u!114 &1775664294134457637
 MonoBehaviour:
@@ -1443,11 +1447,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Opsive.UltimateCharacterController::Opsive.UltimateCharacterController.Inventory.ItemSetManager
   m_ItemSetGroups:
-  - m_SerializedItemCategory: {fileID: 114688281249701904, guid: 5481010ef14c32f4cb7b6661b0c59fb4, type: 2}
+  - m_SerializedItemCategory: {fileID: -3346775436849493861, guid: 4d325b7831c23df45a9f51480589d698, type: 2}
     m_StartingItemSetRules:
-    - {fileID: 11400000, guid: a26ce96f0eca43d4fbf76b9d2203da18, type: 2}
+    - {fileID: 11400000, guid: cce78d0b955183e4fbf2f7d0ba2f533c, type: 2}
   m_OnAddItemUpdateItemSetsOption: 0
-  m_ItemCollection: {fileID: 11400000, guid: 5481010ef14c32f4cb7b6661b0c59fb4, type: 2}
+  m_ItemCollection: {fileID: 11400000, guid: 4d325b7831c23df45a9f51480589d698, type: 2}
 --- !u!114 &6423469310439427047
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1724,13 +1728,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5114445088234327179}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalRotation: {x: 0.05730845, y: -0.7787923, z: 0.5923372, w: 0.19833075}
+  m_LocalPosition: {x: 0.012, y: -0.15, z: -0.054}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2344180995725001130}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 70.97, y: -132.337, z: 26.54}
 --- !u!114 &3000437845991105913
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1744,7 +1748,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Opsive.UltimateCharacterController::Opsive.UltimateCharacterController.Items.CharacterItemSlot
   m_ID: 0
---- !u!1 &7945867555783759500
+--- !u!1 &8657686842731759162
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1752,22 +1756,22 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 6038625597686006656}
-  - component: {fileID: 8359911439150520723}
-  m_Layer: 0
-  m_Name: Items
+  - component: {fileID: 3499592304578181213}
+  - component: {fileID: 557335193929511932}
+  m_Layer: 30
+  m_Name: LeftHandAttach
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &6038625597686006656
+--- !u!4 &3499592304578181213
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7945867555783759500}
+  m_GameObject: {fileID: 8657686842731759162}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
@@ -1776,19 +1780,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 2901077382682226810}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &8359911439150520723
+--- !u!114 &557335193929511932
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7945867555783759500}
+  m_GameObject: {fileID: 8657686842731759162}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 259de180f6aec024e8af5ebcd379cc85, type: 3}
+  m_Script: {fileID: 11500000, guid: b3ebcf42a9d8f9145a73c60c46c60bc2, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Opsive.UltimateCharacterController::Opsive.UltimateCharacterController.Items.CharacterItemSlot
-  m_ID: 1
+  m_EditorClassIdentifier: Opsive.UltimateCharacterController::Opsive.UltimateCharacterController.Objects.ObjectIdentifier
+  m_ID: 50001101
 --- !u!1001 &4689968013294375662
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2157,7 +2161,7 @@ PrefabInstance:
       addedObject: {fileID: 8344539729089002049}
     - targetCorrespondingSourceObject: {fileID: -1633487744486694252, guid: 36078ab0369161e49a29d349ae3e0739, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 6038625597686006656}
+      addedObject: {fileID: 3499592304578181213}
     - targetCorrespondingSourceObject: {fileID: -2189267025489947836, guid: 36078ab0369161e49a29d349ae3e0739, type: 3}
       insertIndex: -1
       addedObject: {fileID: 587768940525755046}
