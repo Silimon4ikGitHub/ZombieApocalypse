@@ -128,7 +128,10 @@ namespace StarterAssets
             
             _hasAnimator = TryGetComponent(out _animator);
             _controller = GetComponent<CharacterController>();
+            
             _input = GetComponent<StarterAssetsInputs>();
+
+            Debug.Log("[TPS_Controller] _input = " + (_input == null).ToString());
             _playerInput = GetComponent<PlayerInput>();
 
             AssignAnimationIDs();
@@ -284,7 +287,7 @@ namespace StarterAssets
                 {
                     _verticalVelocity = -2f;
                 }
-
+                Debug.Log("[TPS_Controller] inside = " + (_input == null).ToString());
                 // Jump
                 if (_input.jump && _jumpTimeoutDelta <= 0.0f)
                 {
